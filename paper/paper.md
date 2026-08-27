@@ -1,5 +1,5 @@
 ---
-title: "Replication and robustness of unstable modes in the four-dimensional causal-set d'Alembertian"
+title: "[Re] Unstable modes in the four-dimensional causal-set d'Alembertian: replication and robustness"
 tags:
   - causal sets
   - nonlocal operators

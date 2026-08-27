@@ -63,8 +63,9 @@ to the development environment.
 
 ## Manuscript
 
-The submission manuscript is `paper/paper.md`; `paper/paper-preview.pdf` is a
-typeset review copy prepared for submission to ReScience C.
+The submission manuscript is `paper/paper.md`; `paper/article.pdf` is the
+typeset article prepared for submission to ReScience C. Journal metadata are in
+`paper/metadata.yaml`.
 
 ## Numerical method
 
