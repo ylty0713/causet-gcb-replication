@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying replication article."
+title: "Four-dimensional causal-set d'Alembertian stability replication"
+type: software
+authors:
+  - family-names: "LiWeibing"
+    email: "clodius0713@gmail.com"
+    affiliation: "Independent Researcher, China"
+repository-code: "https://github.com/ylty0713/causet-gcb-replication"
+version: 1.0.0
+date-released: 2026-08-27
+license: MIT
+keywords:
+  - causal sets
+  - nonlocal operators
+  - numerical stability
+  - replication
+
